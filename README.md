@@ -1,4 +1,16 @@
-# vinext-starter
+# Jonathan Ferreira — Professional Portfolio
+
+Personal portfolio presenting selected software products, product and interface design, AI-assisted development, and a professional database administration background.
+
+**Focus:** AI-first software development, junior full-stack roles, applied AI and automation. The currently published site still reflects an earlier Product & UI Design positioning.
+
+- [GitHub profile](https://github.com/jonathanfferreira)
+- [Selected project case summaries](https://github.com/jonathanfferreira/jonathanfferreira/blob/main/PROJECTS.md)
+- [LinkedIn](https://www.linkedin.com/in/fferreirajonathan/)
+
+## Technical setup
+
+The original starter documentation follows below.
 
 A clean full-stack starter running on [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and Drizzle support.
 
